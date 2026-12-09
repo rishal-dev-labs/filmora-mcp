@@ -1,0 +1,32 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "filmora-mcp"
+version = "0.0.1"
+description = "Unofficial open-source MCP server for editing Wondershare Filmora projects (.wfp) with Claude, ChatGPT and other AI assistants."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Rishal Singh" }]
+keywords = ["mcp", "model-context-protocol", "filmora", "video-editing", "claude", "ai"]
+classifiers = [
+    "Development Status :: 1 - Planning",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video :: Non-Linear Editor",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/devrishal-organisation/filmora-mcp"
+Issues = "https://github.com/devrishal-organisation/filmora-mcp/issues"
+
+[project.scripts]
+filmora-mcp = "filmora_mcp.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/filmora_mcp"]
