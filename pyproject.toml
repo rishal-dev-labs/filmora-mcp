@@ -22,8 +22,8 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/devrishal-organisation/filmora-mcp"
-Issues = "https://github.com/devrishal-organisation/filmora-mcp/issues"
+Homepage = "https://github.com/rishal-dev-labs/filmora-mcp"
+Issues = "https://github.com/rishal-dev-labs/filmora-mcp/issues"
 
 [project.scripts]
 filmora-mcp = "filmora_mcp.__main__:main"
