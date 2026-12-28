@@ -93,7 +93,7 @@ pip install filmora-mcp
 Until then, from source:
 
 ```bash
-git clone https://github.com/devrishal-organisation/filmora-mcp.git
+git clone https://github.com/rishal-dev-labs/filmora-mcp.git
 cd filmora-mcp
 pip install -e .
 ```
